@@ -79,7 +79,7 @@ FSR 4 uses a separate native implementation and has additional platform and hard
 
 The FSR 4 path can also integrate with VulkanMod through the native interoperability layer.
 
-Note: FSR 4 will only work for Windows and will not getting support for Linux or MacOS
+Note: FSR 4 will only work for Windows and Linux and will not getting support for MacOS
 ---
 
 ## Installation
